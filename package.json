@@ -21,6 +21,6 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/pranavred/claude-code-logodesign-skill.git"
+    "url": "git+https://github.com/pranavred/claude-code-logodesign-skill.git"
   }
 }
