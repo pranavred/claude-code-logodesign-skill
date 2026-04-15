@@ -1,0 +1,19 @@
+{
+  "name": "logodesign",
+  "description": "Professional logo design skill for Claude Code. Guides a full design process from discovery through SVG authoring, multi-variant preview, dark mode variants, and optimization.",
+  "version": "1.0.0",
+  "author": {
+    "name": "pranavred",
+    "url": "https://github.com/pranavred"
+  },
+  "license": "MIT",
+  "keywords": [
+    "logo",
+    "design",
+    "svg",
+    "branding",
+    "icons",
+    "graphics"
+  ],
+  "skills": "./skills/"
+}

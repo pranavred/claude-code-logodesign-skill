@@ -1,0 +1,36 @@
+{
+  "name": "claude-code-logodesign-skill",
+  "owner": {
+    "name": "pranavred",
+    "url": "https://github.com/pranavred"
+  },
+  "metadata": {
+    "description": "Professional logo design skill for Claude Code",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "logodesign",
+      "source": "./",
+      "description": "Professional logo design skill for Claude Code. Guides a full design process from discovery through SVG authoring, multi-variant preview, dark mode variants, and optimization.",
+      "version": "1.0.0",
+      "author": {
+        "name": "pranavred",
+        "url": "https://github.com/pranavred"
+      },
+      "license": "MIT",
+      "keywords": [
+        "logo",
+        "design",
+        "svg",
+        "branding",
+        "icons",
+        "graphics"
+      ],
+      "category": "workflows",
+      "skills": [
+        "./skills/logo-design"
+      ]
+    }
+  ]
+}
