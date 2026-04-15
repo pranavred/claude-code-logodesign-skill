@@ -1,0 +1,26 @@
+{
+  "name": "claude-code-logodesign-skill",
+  "version": "1.0.0",
+  "description": "Professional SVG logo design skill for Claude Code",
+  "license": "MIT",
+  "author": "pranavred",
+  "keywords": [
+    "claude-code",
+    "plugin",
+    "logo",
+    "design",
+    "svg",
+    "branding",
+    "icons",
+    "graphics"
+  ],
+  "files": [
+    ".claude-plugin/",
+    "skills/",
+    "CLAUDE.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/pranavred/claude-code-logodesign-skill.git"
+  }
+}

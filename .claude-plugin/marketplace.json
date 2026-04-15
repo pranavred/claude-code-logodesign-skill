@@ -11,7 +11,11 @@
   "plugins": [
     {
       "name": "logodesign",
-      "source": "./",
+      "source": {
+        "source": "npm",
+        "package": "claude-code-logodesign-skill",
+        "version": "1.0.0"
+      },
       "description": "Professional logo design skill for Claude Code. Guides a full design process from discovery through SVG authoring, multi-variant preview, dark mode variants, and optimization.",
       "version": "1.0.0",
       "author": {
