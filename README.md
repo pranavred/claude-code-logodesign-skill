@@ -4,20 +4,26 @@ A Claude Code plugin that guides a professional SVG logo design process -- from 
 
 ## Install
 
-**Global (available in all projects):**
+**Via npm (recommended):**
+
+```bash
+npx claude-code-logodesign-skill
+```
+
+This copies the skill into `~/.claude/skills/logo-design/`, making it available in all projects.
+
+To uninstall:
+
+```bash
+npx claude-code-logodesign-skill uninstall
+```
+
+**Manual install from GitHub:**
 
 ```bash
 git clone https://github.com/pranavred/claude-code-logodesign-skill.git
 mkdir -p ~/.claude/skills
-ln -s "$(pwd)/claude-code-logodesign-skill/skills/logo-design" ~/.claude/skills/logo-design
-```
-
-**Per-project (available in one project):**
-
-```bash
-git clone https://github.com/pranavred/claude-code-logodesign-skill.git
-mkdir -p /path/to/your/project/.claude/skills
-ln -s "$(pwd)/claude-code-logodesign-skill/skills/logo-design" /path/to/your/project/.claude/skills/logo-design
+cp -r claude-code-logodesign-skill/skills/logo-design ~/.claude/skills/logo-design
 ```
 
 ## Usage
